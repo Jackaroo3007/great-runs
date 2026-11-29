@@ -4,12 +4,14 @@
   "announcement": {
     "enabled": true,
     "expiresAt": "2026-11-29T19:40:00Z",
-    "color": "#0080ff",
+    "color": "#40ff40",
     "text": [
-      "NEW BEST:",
-      "Brian Cheese has just got a new best of 41% on ashley wave trials!"
+      "Demonlist Changes:",
+      "KILLSTEALER has been raised from #21 to #17 on the Demon List, above Silent clubstep and below Ashley Wave Trials.",
+      "Subsuming Vortex has been raised from #22 to #18 on the Demon List, above Silent clubstep and below KILLSTEALER.",
+      "Penumbral and Ultra Paracosm have been swapped on the Demon List, with Penumbral now sitting above at #20."
     ],
-    "percentage": 41.22
+    "percentage": null
   },
   "runs": [
     {
