@@ -24,8 +24,8 @@
       "game": "Ashley Wave Trials",
       "difficulty": "Top 16",
       "runner": "Brian Cheese",
-      "target": "16%",
-      "live": false,
+      "target": "21%",
+      "live": true,
       "streamUrl": "https://www.twitch.tv/brian_cheese"
     },
     {
@@ -91,6 +91,10 @@
     }
   ],
   "percentageChanges": [
+    {
+      "date": "2026-11-29",
+      "text": "Ashley Wave Trials XP drop target for Brian Cheese: 16% -> 21%."
+    },
     {
       "date": "2026-11-26",
       "text": "Added the Silent Acropolis XP drop target for GDHover: 50%."
