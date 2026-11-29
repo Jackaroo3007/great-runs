@@ -3,13 +3,13 @@
   "boardStatus": "ONLINE",
   "announcement": {
     "enabled": true,
-    "expiresAt": "2026-11-27T01:00:00Z",
-    "color": "#a0a000",
+    "expiresAt": "2026-11-29T19:40:00Z",
+    "color": "#0080ff",
     "text": [
-      "Sorry for the maintenance!",
-      "The website has gone through a little bit of an update and had to go through maintenance for a minute."
+      "NEW BEST:",
+      "Brian Cheese has just got a new best of 41% on ashley wave trials!"
     ],
-    "percentage": null
+    "percentage": 41.22
   },
   "runs": [
     {
