@@ -2,28 +2,17 @@
   "title": "Great Runs",
   "boardStatus": "ONLINE",
   "announcement": {
-    "enabled": true,
-    "expiresAt": "2026-11-30T01:00:00Z",
-    "color": "#40ff40",
+    "enabled": false,
+    "expiresAt": "2026-11-30T24:00:00Z",
+    "color": "#4271ff",
     "text": [
-      "KILLSTEALER has been raised from #21 to #17 on the Demon List, above Silent clubstep and below Ashley Wave Trials.",
+      "i n j u r y has been verified by Doggie after 11 Days and 38,000 Attempts!",
       "",
-      "Subsuming Vortex has been raised from #22 to #18 on the Demon List, above Silent clubstep and below KILLSTEALER.",
-      "",
-      "Penumbral and Ultra Paracosm have been swapped on the Demon List, with Penumbral now sitting above at #20."
+      "https://www.youtube.com/watch?v=vV_IzkpM58w"
     ],
-    "percentage": null,
-    "title": "Demonlist Changes:"
+    "percentage": 100
   },
   "runs": [
-    {
-      "game": "Silent Acropolis",
-      "difficulty": "Predicted Top VON",
-      "runner": "Hover",
-      "target": "50%",
-      "live": false,
-      "streamUrl": "https://www.twitch.tv/gdhover"
-    },
     {
       "game": "Heliopolis",
       "difficulty": "Predicted Top 1",
@@ -39,6 +28,14 @@
       "target": "23%",
       "live": false,
       "streamUrl": "https://www.twitch.tv/brian_cheese"
+    },
+    {
+      "game": "Silent Acropolis",
+      "difficulty": "Predicted Top VON",
+      "runner": "Hover",
+      "target": "50%",
+      "live": false,
+      "streamUrl": "https://www.twitch.tv/gdhover"
     }
   ],
   "recentUpdates": [
