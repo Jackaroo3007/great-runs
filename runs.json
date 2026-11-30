@@ -2,7 +2,7 @@
   "title": "Great Runs",
   "boardStatus": "ONLINE",
   "announcement": {
-    "enabled": false,
+    "enabled": true,
     "expiresAt": "2026-12-01T00:00:00Z",
     "color": "#4271ff",
     "text": [
