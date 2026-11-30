@@ -18,7 +18,7 @@
       "difficulty": "Predicted Top 1",
       "runner": "Zoink",
       "target": "40%",
-      "live": false,
+      "live": true,
       "streamUrl": "https://www.twitch.tv/zoinkgd"
     },
     {
