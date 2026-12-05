@@ -18,7 +18,7 @@
       "difficulty": "Predicted Top 1",
       "runner": "Zoink",
       "target": "40%",
-      "live": false,
+      "live": true,
       "streamUrl": "https://www.twitch.tv/zoinkgd"
     },
     {
@@ -34,7 +34,7 @@
       "difficulty": "Predicted Top VON",
       "runner": "Hover",
       "target": "50%",
-      "live": true,
+      "live": false,
       "streamUrl": "https://www.twitch.tv/gdhover"
     }
   ],
